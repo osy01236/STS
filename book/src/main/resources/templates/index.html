@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>차차장경매</title>
+
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" th:href="@{/css/default.css}">
+
+</head>
+<body>
+<!-- tailwind
+ 	너비 width
+ 	w-값
+	w-1(0.25rme), w-2, w-4(1rme) w-8(2rme)
+	퍼센트 너비 w1/2 50% , w2/3 66.666% w-full 100%
+	px 단위설정 w-[1000px]
+ -->
+	<div id="wrap" class="w-[1200px] mx-auto">
+		<div th:replace="~{fragments/header :: header}"></div>
+		<main id="main">
+			<div class="flex flex-wrap">
+				<div>
+					<img alt="" src="https:/loremflickr.com/400/300/auction?random=1">
+				</div>
+				<div>
+					<img alt="" src="https:/loremflickr.com/400/300/auction?random=2">
+				</div>
+				<div>
+					<img alt="" src="https:/loremflickr.com/400/300/auction?random=3">
+				</div>
+				<div>
+					<img alt="" src="https:/loremflickr.com/400/300/auction?random=4">
+				</div>
+				<div>
+					<img alt="" src="https:/loremflickr.com/400/300/auction?random=5">
+				</div>
+				<div>
+					<img alt="" src="https:/loremflickr.com/400/300/auction?random=6">
+				</div>
+			</div>
+		</main>
+		
+	</div>
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	
+</body>
+</html>
+
+
+<script>
+
+
+</script>

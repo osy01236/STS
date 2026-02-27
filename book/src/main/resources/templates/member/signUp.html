@@ -1,0 +1,54 @@
+
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<title>차차장경매</title>
+
+ <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="stylesheet" th:href="@{/css/default.css}">
+
+</head>
+<body>
+
+	<div id="wrap" class="w-[1200px] mx-auto">
+		<div th:replace="~{fragments/header :: header}"></div>
+		<main id="main">
+		<!-- 회원가입 양식 (form) -->
+			
+			<div>
+				<form th:object=${memberDTO} method="post" th:action="@{/signUp}">
+					<div>
+						<input type="text" th:field="*{userId}" placeholder="아이디" class="border border rounded-xl w-full ">
+					    <p class="error"></p>
+					</div>
+					<div>
+						<input type="password" th:field="*{password}" placeholder="비밀번호" class="border border -mt-px rounded-xl w-full">
+					    <p class="error"></p>
+					</div>
+					<div>
+						<input type="email" th:field="*{email}" placeholder="이메일" class="border border -mt-px rounded-xl w-full">
+					    <p class="error"></p>
+					</div>
+					<div>
+						<button>가입</button>
+					</div>
+				</form>
+			</div>
+			
+			
+			
+			
+		</main>
+		
+	</div>
+	<div th:replace="~{fragments/footer :: footer}"></div>
+	
+</body>
+</html>
+
+
+<script>
+
+
+</script>
