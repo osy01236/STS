@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.book2.Repository.MemberRepository">
+	<insert id="save" parameterType="com.book2.DTO.MemberDTO">
+		insert into test_member (name, age, email, createdAt)
+		values(#{name}, #{age}, #{email} #{createdAt})
+	
+	</insert>
+
+    <select id="selectAll" resultType="com.book2.DTO.MemberDTO">
+    	select * from test_member
+ 
+	</select>
+</mapper>

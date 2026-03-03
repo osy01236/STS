@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Board</title>
+</head>
+<body>
+
+	<div th:if="${#lists.isEmpty(list)}">등록된 게시글이 없습니다.</div>
+
+	<table>
+		<tr>
+			<th>번호</th><th>제목</th><th>작성자</th><th>작성일</th>
+		</tr>
+		<tr th:each="row : ${list}">
+			<td th:text="${row.id}"></td> 
+			<td><a th:href="@{/entire(id=${row.id})}" th:text="${row.title}"></a></td> 
+			<td th:text="${row.user}"></td> 
+			<td th:text="${row.createdAt}"></td> 
+		</tr> 
+		
+	</table>
+
+
+
+</body>
+</html>

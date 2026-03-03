@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE mapper
+  PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+  "https://mybatis.org/dtd/mybatis-3-mapper.dtd">
+  
+  <mapper namespace="com.book2.Repository.BoardRepository">
+  
+  <insert id="save" parameterType="com.book2.DTO.BoardDTO">
+  		insert into test_board(title, detail, user)
+  		values(#{title}, #{detail}, #{user} )
+  </insert>
+  <select id="findAll" resultType="com.book2.DTO.BoardDTO">
+  		select * from test_board
+  		 ORDER BY created_at DESC
+  </select>
+  <select id="findById" parameterType="long"
+        resultType="com.book2.DTO.BoardDTO">
+    select * from test_board
+    WHERE id = #{id}
+</select>	
+  
+  
+  
+  
+  
+  </mapper>

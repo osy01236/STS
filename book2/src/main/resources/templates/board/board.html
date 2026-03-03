@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Insert title here</title>
+</head>
+<body>
+
+	<form method="get" th:action="@{/save}" th:object="${boardDTO}">
+		제목: <input type="text" th:field="*{title}"> <br>
+		내용: <input type="text" th:field="*{detail}"> <br>
+		작성자: <input type="text" th:field="*{user}"> <br>
+		
+		<button>등록</button>
+	</form>
+	
+
+
+</body>
+</html>
